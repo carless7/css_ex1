@@ -2,7 +2,7 @@ import re
 import math
 import argparse
 from pathlib import Path
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt # pyright: ignore[reportMissingModuleSource]
 
 SEND_RE = re.compile(
     r'^\+\s+(?P<t>\d+(?:\.\d+)?)\s+1\s+2\s+tcp\s+(?P<size>\d+)\s+\S+\s+1\s+1\.0\s+3\.1\s+(?P<seq>\d+)\s+(?P<pid>\d+)\s*$'

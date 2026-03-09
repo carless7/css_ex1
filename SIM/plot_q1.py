@@ -1,7 +1,7 @@
 import re
 import argparse
 from pathlib import Path
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt # pyright: ignore[reportMissingModuleSource]
 
 
 SEG_RE = re.compile(
